@@ -1,0 +1,72 @@
+[
+  {
+    "id": "claude-code-hooks-mastery",
+    "name": "Claude Code Hooks Mastery",
+    "description": "Master all 8 Claude Code hook lifecycle events with examples",
+    "fullDescription": "A comprehensive repository for quickly mastering how to use Claude Code hooks to add deterministic control over Claude Code's behavior, including all 8 hook lifecycle events.",
+    "category": "Workflow",
+    "githubUrl": "https://github.com/disler/claude-code-hooks-mastery",
+    "author": "disler",
+    "tags": ["lifecycle", "examples", "tutorial"]
+  },
+  {
+    "id": "johnlindquist-claude-hooks",
+    "name": "Claude Hooks (TypeScript)",
+    "description": "TypeScript-powered hook system with full type safety",
+    "fullDescription": "A TypeScript-powered hook system for Claude Code that provides full type safety and auto-completion for building robust hooks.",
+    "category": "Utility",
+    "githubUrl": "https://github.com/johnlindquist/claude-hooks",
+    "author": "johnlindquist",
+    "tags": ["typescript", "type-safety", "sdk"]
+  },
+  {
+    "id": "cchooks",
+    "name": "CCHooks (Python SDK)",
+    "description": "Lightweight Python toolkit for building Claude Code hooks",
+    "fullDescription": "A lightweight Python Toolkit that makes building Claude Code hooks as simple as writing a few lines of code.",
+    "category": "Utility",
+    "githubUrl": "https://github.com/GowayLee/cchooks",
+    "author": "GowayLee",
+    "tags": ["python", "sdk", "toolkit"]
+  },
+  {
+    "id": "decider-claude-hooks",
+    "name": "Claude Hooks (Validation)",
+    "description": "Automatic validation and quality checks for Claude Code sessions",
+    "fullDescription": "A lightweight Python-based hook system for Claude Code that provides automatic validation and quality checks during Claude Code sessions.",
+    "category": "Validation",
+    "githubUrl": "https://github.com/decider/claude-hooks",
+    "author": "decider",
+    "tags": ["python", "validation", "quality"]
+  },
+  {
+    "id": "evanl1-claude-code-hooks",
+    "name": "Claude Code Hooks Collection",
+    "description": "15 Git hooks for enforcing development standards and security",
+    "fullDescription": "A comprehensive collection of 15 Git hooks designed to enforce development standards, best practices, and security protocols with automated validation, auditing, and terminal beautification.",
+    "category": "Validation",
+    "githubUrl": "https://github.com/EvanL1/claude-code-hooks",
+    "author": "EvanL1",
+    "tags": ["git-hooks", "security", "standards"]
+  },
+  {
+    "id": "multi-agent-observability",
+    "name": "Multi-Agent Observability",
+    "description": "Real-time monitoring for Claude Code agents",
+    "fullDescription": "Real-time monitoring for Claude Code agents through simple hook event tracking.",
+    "category": "Monitoring",
+    "githubUrl": "https://github.com/disler/claude-code-hooks-multi-agent-observability",
+    "author": "disler",
+    "tags": ["monitoring", "observability", "tracking"]
+  },
+  {
+    "id": "claudekit",
+    "name": "ClaudeKit",
+    "description": "Toolkit of custom commands, hooks, and utilities",
+    "fullDescription": "A comprehensive toolkit of custom commands, hooks, and utilities for Claude Code to enhance your development workflow.",
+    "category": "Utility",
+    "githubUrl": "https://github.com/carlrannaberg/claudekit",
+    "author": "carlrannaberg",
+    "tags": ["toolkit", "commands", "utilities"]
+  }
+]
